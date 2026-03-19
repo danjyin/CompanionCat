@@ -1,0 +1,492 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA000001 /* CompanionCatApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA000001 /* CompanionCatApp.swift */; };
+		AA000002 /* AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA000002 /* AppRouter.swift */; };
+		AA000003 /* UserProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA000003 /* UserProfile.swift */; };
+		AA000004 /* PetState.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA000004 /* PetState.swift */; };
+		AA000005 /* MemoryItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA000005 /* MemoryItem.swift */; };
+		AA000006 /* ChatMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA000006 /* ChatMessage.swift */; };
+		AA000007 /* EventLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA000007 /* EventLog.swift */; };
+		AA000008 /* ReminderPreference.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA000008 /* ReminderPreference.swift */; };
+		AA000009 /* PersistenceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA000009 /* PersistenceService.swift */; };
+		AA000010 /* PetSimulationEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA000010 /* PetSimulationEngine.swift */; };
+		AA000011 /* MemoryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA000011 /* MemoryService.swift */; };
+		AA000012 /* PromptBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA000012 /* PromptBuilder.swift */; };
+		AA000013 /* CompanionAIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA000013 /* CompanionAIService.swift */; };
+		AA000014 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA000014 /* NotificationService.swift */; };
+		AA000015 /* WidgetSyncService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA000015 /* WidgetSyncService.swift */; };
+		AA000016 /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA000016 /* HomeViewModel.swift */; };
+		AA000017 /* ChatViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA000017 /* ChatViewModel.swift */; };
+		AA000018 /* CareViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA000018 /* CareViewModel.swift */; };
+		AA000019 /* MemoryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA000019 /* MemoryViewModel.swift */; };
+		AA000020 /* SettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA000020 /* SettingsViewModel.swift */; };
+		AA000021 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA000021 /* HomeView.swift */; };
+		AA000022 /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA000022 /* ChatView.swift */; };
+		AA000023 /* CareView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA000023 /* CareView.swift */; };
+		AA000024 /* MemoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA000024 /* MemoryView.swift */; };
+		AA000025 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA000025 /* SettingsView.swift */; };
+		AA000026 /* CatTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA000026 /* CatTheme.swift */; };
+		AA000027 /* CatAnimationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA000027 /* CatAnimationView.swift */; };
+		AA000028 /* NeedBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA000028 /* NeedBarView.swift */; };
+		AA000029 /* MoodBadgeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA000029 /* MoodBadgeView.swift */; };
+		AA000030 /* MockData.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA000030 /* MockData.swift */; };
+		/* Widget */
+		AB000001 /* CompanionCatWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000001 /* CompanionCatWidget.swift */; };
+		/* Live Activity */
+		AC000001 /* CatLiveActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000001 /* CatLiveActivity.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		BA000001 /* CompanionCatApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionCatApp.swift; sourceTree = "<group>"; };
+		BA000002 /* AppRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRouter.swift; sourceTree = "<group>"; };
+		BA000003 /* UserProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserProfile.swift; sourceTree = "<group>"; };
+		BA000004 /* PetState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetState.swift; sourceTree = "<group>"; };
+		BA000005 /* MemoryItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoryItem.swift; sourceTree = "<group>"; };
+		BA000006 /* ChatMessage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatMessage.swift; sourceTree = "<group>"; };
+		BA000007 /* EventLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventLog.swift; sourceTree = "<group>"; };
+		BA000008 /* ReminderPreference.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderPreference.swift; sourceTree = "<group>"; };
+		BA000009 /* PersistenceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceService.swift; sourceTree = "<group>"; };
+		BA000010 /* PetSimulationEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetSimulationEngine.swift; sourceTree = "<group>"; };
+		BA000011 /* MemoryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoryService.swift; sourceTree = "<group>"; };
+		BA000012 /* PromptBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PromptBuilder.swift; sourceTree = "<group>"; };
+		BA000013 /* CompanionAIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionAIService.swift; sourceTree = "<group>"; };
+		BA000014 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		BA000015 /* WidgetSyncService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetSyncService.swift; sourceTree = "<group>"; };
+		BA000016 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		BA000017 /* ChatViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatViewModel.swift; sourceTree = "<group>"; };
+		BA000018 /* CareViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CareViewModel.swift; sourceTree = "<group>"; };
+		BA000019 /* MemoryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoryViewModel.swift; sourceTree = "<group>"; };
+		BA000020 /* SettingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewModel.swift; sourceTree = "<group>"; };
+		BA000021 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		BA000022 /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
+		BA000023 /* CareView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CareView.swift; sourceTree = "<group>"; };
+		BA000024 /* MemoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoryView.swift; sourceTree = "<group>"; };
+		BA000025 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		BA000026 /* CatTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CatTheme.swift; sourceTree = "<group>"; };
+		BA000027 /* CatAnimationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CatAnimationView.swift; sourceTree = "<group>"; };
+		BA000028 /* NeedBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NeedBarView.swift; sourceTree = "<group>"; };
+		BA000029 /* MoodBadgeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoodBadgeView.swift; sourceTree = "<group>"; };
+		BA000030 /* MockData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockData.swift; sourceTree = "<group>"; };
+		BB000001 /* CompanionCatWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionCatWidget.swift; sourceTree = "<group>"; };
+		BC000001 /* CatLiveActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CatLiveActivity.swift; sourceTree = "<group>"; };
+		/* Targets */
+		CC000001 /* CompanionCat.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CompanionCat.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CC000002 /* CompanionCatWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = CompanionCatWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		CC000003 /* CompanionCatLiveActivity.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = CompanionCatLiveActivity.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		ROOT /* = */ = {
+			isa = PBXGroup;
+			children = (
+				GRP_APP /* CompanionCat */,
+				GRP_WIDGET /* CompanionCatWidget */,
+				GRP_LIVE /* CompanionCatLiveActivity */,
+				GRP_PRODUCTS /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+
+		GRP_PRODUCTS /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CC000001 /* CompanionCat.app */,
+				CC000002 /* CompanionCatWidget.appex */,
+				CC000003 /* CompanionCatLiveActivity.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+
+		GRP_APP /* CompanionCat */ = {
+			isa = PBXGroup;
+			children = (
+				GRP_APP_APP /* App */,
+				GRP_MODELS /* Models */,
+				GRP_SERVICES /* Services */,
+				GRP_VIEWMODELS /* ViewModels */,
+				GRP_FEATURES /* Features */,
+				GRP_UI /* UI */,
+				GRP_RESOURCES /* Resources */,
+			);
+			path = CompanionCat;
+			sourceTree = "<group>";
+		};
+
+		GRP_APP_APP = {
+			isa = PBXGroup;
+			children = (BA000001, BA000002);
+			path = App;
+			sourceTree = "<group>";
+		};
+
+		GRP_MODELS = {
+			isa = PBXGroup;
+			children = (BA000003, BA000004, BA000005, BA000006, BA000007, BA000008);
+			path = Models;
+			sourceTree = "<group>";
+		};
+
+		GRP_SERVICES = {
+			isa = PBXGroup;
+			children = (BA000009, BA000010, BA000011, BA000012, BA000013, BA000014, BA000015);
+			path = Services;
+			sourceTree = "<group>";
+		};
+
+		GRP_VIEWMODELS = {
+			isa = PBXGroup;
+			children = (BA000016, BA000017, BA000018, BA000019, BA000020);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+
+		GRP_FEATURES = {
+			isa = PBXGroup;
+			children = (BA000021, BA000022, BA000023, BA000024, BA000025);
+			path = Features;
+			sourceTree = "<group>";
+		};
+
+		GRP_UI = {
+			isa = PBXGroup;
+			children = (BA000026, BA000027, BA000028, BA000029);
+			path = UI;
+			sourceTree = "<group>";
+		};
+
+		GRP_RESOURCES = {
+			isa = PBXGroup;
+			children = (BA000030);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+
+		GRP_WIDGET = {
+			isa = PBXGroup;
+			children = (BB000001);
+			path = CompanionCatWidget;
+			sourceTree = "<group>";
+		};
+
+		GRP_LIVE = {
+			isa = PBXGroup;
+			children = (BC000001);
+			path = CompanionCatLiveActivity;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		TGT_APP /* CompanionCat */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BCL_APP;
+			buildPhases = (
+				BPS_APP_SRC /* Sources */,
+			);
+			dependencies = ();
+			name = CompanionCat;
+			productName = CompanionCat;
+			productReference = CC000001 /* CompanionCat.app */;
+			productType = "com.apple.product-type.application";
+		};
+
+		TGT_WIDGET /* CompanionCatWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BCL_WIDGET;
+			buildPhases = (
+				BPS_WIDGET_SRC /* Sources */,
+			);
+			dependencies = ();
+			name = CompanionCatWidget;
+			productName = CompanionCatWidget;
+			productReference = CC000002 /* CompanionCatWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+
+		TGT_LIVE /* CompanionCatLiveActivity */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BCL_LIVE;
+			buildPhases = (
+				BPS_LIVE_SRC /* Sources */,
+			);
+			dependencies = ();
+			name = CompanionCatLiveActivity;
+			productName = CompanionCatLiveActivity;
+			productReference = CC000003 /* CompanionCatLiveActivity.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		PROJECT /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1530;
+				LastUpgradeCheck = 1530;
+				TargetAttributes = {
+					TGT_APP = { CreatedOnToolsVersion = 15.3; };
+					TGT_WIDGET = { CreatedOnToolsVersion = 15.3; };
+					TGT_LIVE = { CreatedOnToolsVersion = 15.3; };
+				};
+			};
+			buildConfigurationList = BCL_PROJECT;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base);
+			mainGroup = ROOT;
+			productRefGroup = GRP_PRODUCTS /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				TGT_APP /* CompanionCat */,
+				TGT_WIDGET /* CompanionCatWidget */,
+				TGT_LIVE /* CompanionCatLiveActivity */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BPS_APP_SRC = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA000001, AA000002, AA000003, AA000004, AA000005,
+				AA000006, AA000007, AA000008, AA000009, AA000010,
+				AA000011, AA000012, AA000013, AA000014, AA000015,
+				AA000016, AA000017, AA000018, AA000019, AA000020,
+				AA000021, AA000022, AA000023, AA000024, AA000025,
+				AA000026, AA000027, AA000028, AA000029, AA000030,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		BPS_WIDGET_SRC = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (AB000001);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		BPS_LIVE_SRC = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (AC000001);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		CFG_PRJ_DBG = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("DEBUG=1", "$(inherited)");
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		CFG_PRJ_REL = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+
+		CFG_APP_DBG = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yourcompany.companioncat";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		CFG_APP_REL = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yourcompany.companioncat";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+
+		CFG_WIDGET_DBG = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSExtension = { NSExtensionPointIdentifier = "com.apple.widgetkit-extension"; };
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/../../Frameworks", "@executable_path/Frameworks");
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yourcompany.companioncat.widget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		CFG_WIDGET_REL = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSExtension = { NSExtensionPointIdentifier = "com.apple.widgetkit-extension"; };
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/../../Frameworks", "@executable_path/Frameworks");
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yourcompany.companioncat.widget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+
+		CFG_LIVE_DBG = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/../../Frameworks", "@executable_path/Frameworks");
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yourcompany.companioncat.liveactivity";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		CFG_LIVE_REL = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/../../Frameworks", "@executable_path/Frameworks");
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yourcompany.companioncat.liveactivity";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		BCL_PROJECT = {
+			isa = XCConfigurationList;
+			buildConfigurations = (CFG_PRJ_DBG, CFG_PRJ_REL);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BCL_APP = {
+			isa = XCConfigurationList;
+			buildConfigurations = (CFG_APP_DBG, CFG_APP_REL);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BCL_WIDGET = {
+			isa = XCConfigurationList;
+			buildConfigurations = (CFG_WIDGET_DBG, CFG_WIDGET_REL);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BCL_LIVE = {
+			isa = XCConfigurationList;
+			buildConfigurations = (CFG_LIVE_DBG, CFG_LIVE_REL);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = PROJECT /* Project object */;
+}
